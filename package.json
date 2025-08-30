@@ -1,0 +1,22 @@
+{
+  "name": "event-driven-order-system",
+  "version": "1.0.0",
+  "scripts": {
+    "install-all": "cd order-service && npm install && cd ../inventory-service && npm install && cd ../payment-service && npm install && cd ../notification-service && npm install",
+    "build-all": "cd order-service && npm run build && cd ../inventory-service && npm run build && cd ../payment-service && npm run build && cd ../notification-service && npm run build",
+    "start-all": "cd order-service && npm start & cd ../inventory-service && npm start & cd ../payment-service && npm start & cd ../notification-service && npm start",
+    "start-order": "cd order-service && npm start",
+    "start-inventory": "cd inventory-service && npm start",
+    "start-payment": "cd payment-service && npm start",
+    "start-notification": "cd notification-service && npm start"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.1.3"
+  },
+  "dependencies": {
+    "ioredis": "^5.7.0",
+    "kafkajs": "^2.2.4",
+    "shared": "^0.2.0"
+  }
+}
